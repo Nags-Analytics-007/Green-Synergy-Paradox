@@ -1,0 +1,1 @@
+# Green-Synergy-Paradox
