@@ -1,5 +1,4 @@
 # Green-Synergy-Paradox
-# Green Synergy Paradox
 
 ## Dataset Overview and Dashboard Presentation Guide
 
